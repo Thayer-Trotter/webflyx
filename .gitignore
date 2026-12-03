@@ -2,3 +2,6 @@ touch .gitignore
 secure
 guilty_pleasures.md
 advert.html
+__pychache__
+game_state.jsonl
+game_events.jsonl
